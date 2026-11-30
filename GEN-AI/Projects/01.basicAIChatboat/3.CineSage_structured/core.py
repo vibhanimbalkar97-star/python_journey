@@ -22,13 +22,13 @@ parser = PydanticOutputParser(pydantic_object=Movie)
 
 # create prompt template
 prompt = ChatPromptTemplate.from_messages(
-    
+    [
     ('system', 
-                                           """
-Extract movie information from the paragraph
-     {format_instructions}
-"""),
-                                           ('human', "{paragraph}"))
+     """
+     Extract movie information from the paragraph
+     {format_instructions}"""),
+     ('human', "{movie_paragraph}")
+     ])
 
 
 
@@ -39,5 +39,6 @@ final_prompt = prompt.invoke({"movie_paragraph": para,
                               })
 
 response = model.invoke(final_prompt)
+movie_data = parser.parse(response.content)
 
-print(response.content)
+print(movie_data)
