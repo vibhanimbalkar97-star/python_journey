@@ -1,0 +1,98 @@
+Introduction to Machine Learning
+
+Machine Learning (ML) is a branch of artificial intelligence that
+enables computers to learn patterns from data and make predictions or
+decisions without being explicitly programmed for every task. Instead of
+writing a fixed rule for each situation, developers provide examples and
+data so that an ML model can learn relationships.
+
+Types of Machine Learning
+
+1.  Supervised Learning Supervised learning uses labelled data. Each
+    training example includes input features and the correct output. The
+    model learns the relationship between inputs and outputs, then
+    predicts outputs for new data. Examples:
+
+-   Predicting house prices using location, size, and number of rooms.
+-   Classifying emails as spam or not spam. Common algorithms include
+    Linear Regression, Logistic Regression, Decision Trees, Random
+    Forest, and Support Vector Machines.
+
+2.  Unsupervised Learning Unsupervised learning uses data without
+    labelled answers. The model tries to discover patterns, groups, or
+    structures in the data. Examples:
+
+-   Grouping customers according to their purchasing behaviour.
+-   Finding groups of similar news articles. Common techniques include
+    K-Means Clustering, Hierarchical Clustering, and Principal Component
+    Analysis (PCA).
+
+3.  Reinforcement Learning Reinforcement learning involves an agent that
+    learns by interacting with an environment. The agent takes actions
+    and receives rewards or penalties. Over time, it learns a strategy
+    that aims to maximize the total reward. Examples include training a
+    game-playing program or teaching a robot to navigate an environment.
+
+A Typical Machine Learning Workflow
+
+1.  Define the problem: Decide what needs to be predicted or discovered.
+2.  Collect data: Gather relevant information from suitable sources.
+3.  Clean the data: Handle missing values, duplicate records,
+    inconsistent formats, and incorrect entries.
+4.  Explore the data: Use statistics and visualizations to understand
+    patterns and relationships.
+5.  Prepare features: Select useful input columns and convert data into
+    a format the model can use.
+6.  Split the data: Commonly, data is divided into training and testing
+    sets. The training set teaches the model, while the test set helps
+    evaluate how well it works on unseen examples.
+7.  Train the model: Choose an appropriate algorithm and let it learn
+    from the training data.
+8.  Evaluate the model: Measure performance using suitable metrics. For
+    regression, common metrics include MAE, MSE, RMSE, and R-squared.
+    For classification, common metrics include accuracy, precision,
+    recall, and F1-score.
+9.  Improve the model: Adjust features or model settings and compare
+    results carefully.
+10. Deploy and monitor: Make the model available for use and monitor its
+    performance as new data arrives.
+
+Important Concepts
+
+-   Features: The input variables used by a model, such as house size or
+    age.
+-   Label or target: The value the model is expected to predict in
+    supervised learning, such as house price.
+-   Training: The process in which a model learns patterns from training
+    data.
+-   Prediction: The output produced by a trained model for new input
+    data.
+-   Overfitting: When a model learns the training data too closely,
+    including noise, and performs poorly on new data.
+-   Underfitting: When a model is too simple to learn the important
+    patterns in the data.
+-   Generalization: The ability of a model to perform well on data it
+    has not seen before.
+
+Why Machine Learning Is Useful
+
+Machine learning is used in many areas. Recommendation systems suggest
+products or films based on user activity. Banks may use classification
+models to help identify unusual transactions. Businesses use forecasting
+models to estimate future demand. Healthcare teams may use models to
+support the analysis of medical information, while keeping professional
+judgement and patient safety central.
+
+Limitations and Responsible Use
+
+Machine learning models depend on the quality and relevance of their
+data. Biased or incomplete data can lead to unfair or inaccurate
+predictions. Models can also make mistakes when they encounter
+situations that differ from their training data. Important applications
+should include appropriate testing, privacy protection, human oversight,
+and ongoing monitoring.
+
+In summary, machine learning helps computers learn useful patterns from
+data. A successful ML project requires more than choosing an algorithm:
+it also requires a clearly defined problem, reliable data, careful
+evaluation, and responsible use.

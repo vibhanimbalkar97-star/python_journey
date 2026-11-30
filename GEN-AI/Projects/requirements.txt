@@ -2,16 +2,42 @@ langchain
 langchain-core
 langchain-community
 langgraph
+
+# LLM Providers
 langchain-openai
 langchain-google-genai
 langchain-groq
 langchain-mistralai
+langchain_huggingface
+
+# Vector Database
+chromadb
+
+# Environment Variables
 python-dotenv
 faiss-cpu
+
+# Text Processing
 tiktoken
+
+# API / App Layer (optional but common in RAG apps)
 fastapi
 uvicorn
+
+# Utilities
 requests
-langchain_huggingface
+tqdm
+
+# Embedding Models
 sentence-transformers
 pydantic
+
+# Document Loaders dependencies
+pypdf
+unstructured
+beautifulsoup4
+lxml
+
+# Data Handling
+pandas
+numpy
