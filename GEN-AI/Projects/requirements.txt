@@ -41,3 +41,5 @@ lxml
 # Data Handling
 pandas
 numpy
+
+arxiv
