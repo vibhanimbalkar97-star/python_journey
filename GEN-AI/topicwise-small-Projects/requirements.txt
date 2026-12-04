@@ -43,3 +43,6 @@ pandas
 numpy
 
 arxiv
+
+# tools
+langchain_tavily
