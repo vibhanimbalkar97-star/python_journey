@@ -46,3 +46,4 @@ arxiv
 
 # tools
 langchain_tavily
+tavily
