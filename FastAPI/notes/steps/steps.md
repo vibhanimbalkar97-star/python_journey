@@ -4,6 +4,8 @@ Follow these steps in the same order whenever you get a FastAPI + PostgreSQL pro
 
 ## **Step 1: Create project and install packages**
 
+   type deactivate to comes out of venv of other project.
+
 1. Create project folder `student_management`.
 2. Create virtual environment: `python -m venv .venv`
 3. Activate virtual environment.
